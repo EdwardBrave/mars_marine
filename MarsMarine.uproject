@@ -2,5 +2,14 @@
 	"FileVersion": 3,
 	"EngineAssociation": "5.7",
 	"Category": "",
-	"Description": ""
+	"Description": "",
+	"Plugins": [
+		{
+			"Name": "GameplayStateTree",
+			"Enabled": true
+		}
+	],
+	"AdditionalPluginDirectories": [
+		"Plugins"
+	]
 }
